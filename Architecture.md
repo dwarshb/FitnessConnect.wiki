@@ -4,19 +4,19 @@ This page gives brief overview about the technology stack such as programming la
 ## Technology Stack:
 
 ### Languages:
-Frontend: HTML, CSS, JavaScript (for web) & Kotlin (for mobile)
-Backend: Node.js
-Database: Firebase
-Messaging: CometChat or other third party services for real-time chat
+- Frontend: HTML, CSS, JavaScript (for web) & Kotlin (for mobile)
+- Backend: Node.js
+- Database: Firebase
+- Messaging: CometChat or other third party services for real-time chat
 
 ### Tools:
-Visual Studio Code (for development)
-Git for version control
-Postman for API testing
+- Visual Studio Code (for development)
+- Git for version control
+- Postman for API testing
 
 ### Infrastructure:
-Cloud Hosting: Firebase Hosting or Amazon Web Services (AWS)
-Database Hosting: Firestore
+- Cloud Hosting: Firebase Hosting or Amazon Web Services (AWS)
+- Database Hosting: Firestore
 
 ## Solution Design:
 
