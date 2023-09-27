@@ -1,4 +1,7 @@
 ## Overview
+This page gives detailed information about the requirements and features to be integrated in Fitness Connect Project
+
+***
 
 ## Features
 ### Workout Planner and Tracker:
