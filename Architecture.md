@@ -47,4 +47,6 @@ Database Hosting: Firestore
 - Users will have an internet connection for accessing FitnessConnect.
 - Third-party fitness APIs are available and can be integrated for exercise data.
 
+---
+
 > Please note that this is a high-level overview, and specific details may vary based on the project's scope and requirements.
