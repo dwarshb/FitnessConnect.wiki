@@ -46,7 +46,3 @@ This page gives brief overview about the technology stack such as programming la
 - Users have access to modern web browsers and smartphones.
 - Users will have an internet connection for accessing FitnessConnect.
 - Third-party fitness APIs are available and can be integrated for exercise data.
-
----
-
-> Please note that this is a high-level overview, and specific details may vary based on the project's scope and requirements.
