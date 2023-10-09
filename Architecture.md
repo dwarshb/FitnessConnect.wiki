@@ -30,9 +30,7 @@ This page gives brief overview about the technology stack such as programming la
 - Frontend communicates with backend services for user data, workout plans, and social features.
 - Real-time chat and notifications are handled by the messaging service.
 - Integration with fitness APIs provides exercise data and metrics.
-- Data is securely stored in the Firebase database.
-- Views:
-- https://drive.google.com/drive/folders/1JErct19rhUytmBY1iBtFhnAHUDmEcWeR?usp=sharing
+- Data is securely stored in the Firebase database.![Context View](https://drive.google.com/file/d/1bq3gzvNSoZEtVkbdusujH-zcr08aX6O1/view?usp=drive_link)
 
 ## Non-functional Requirements:
 
