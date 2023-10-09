@@ -25,13 +25,13 @@ This page gives brief overview about the technology stack such as programming la
 - Real-time Communication: Cometchat is a Saas platform that provides tools to build real-time chat and notifications, ensuring instant updates on user interactions.
 - User Authentication: Firebase Authentication for secure user authentication and authorization.
 
-### High-level Context View:
+### High-level Context View & other architecture views:
 - Users interact with FitnessConnect through web and mobile applications.
 - Frontend communicates with backend services for user data, workout plans, and social features.
 - Real-time chat and notifications are handled by the messaging service.
 - Integration with fitness APIs provides exercise data and metrics.
 - Data is securely stored in the Firebase database.
-- https://drive.google.com/drive/folders/1JErct19rhUytmBY1iBtFhnAHUDmEcWeR?usp=sharing
+- Views: https://drive.google.com/drive/folders/1JErct19rhUytmBY1iBtFhnAHUDmEcWeR?usp=sharing
 
 ## Non-functional Requirements:
 
