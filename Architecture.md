@@ -32,6 +32,8 @@ This page gives brief overview about the technology stack such as programming la
 - Integration with fitness APIs provides exercise data and metrics.
 - Data is securely stored in the Firebase database.
 ![Context View](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Context.jpg)Context View
+![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Container.jpg)Container View
+
 
 ## Non-functional Requirements:
 
