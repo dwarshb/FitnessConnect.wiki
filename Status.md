@@ -1,7 +1,67 @@
-## Sprint 1
-- [Create UI for Login Page](https://github.com/dwarshb/FitnessConnect/issues/1)
-- [Create UI for SignUp Page#2](https://github.com/dwarshb/FitnessConnect/issues/2)
-- [Create a Backend for Authentication.#3](https://github.com/dwarshb/FitnessConnect/issues/3)
+# Project {FitnessConnect} Status Update
+| Sprint | Period | Completed % |
+|:--|:--|:--|
+| Sprint 1 | 2023-09-26 to 2023-10-03 | ✅ |
+| Sprint 2 | 2023-10-03 to 2023-10-10 | 🔶 |
+| Sprint 3 | 2023-10-11 to 2023-10-17 | ⛔️  |
+| Sprint 4 | 2023-10-18 to 2023-10-24 | ⛔️  |
 
-## Sprint 2
-- TBD
+
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
+| Sprint | Feature | Status | Completion Percentage |
+|:--|:--|:--|:-- |
+| Sprint 1 | Implementation of Login Page Frontend | ✅ | 100%  |
+| Sprint 1 | Implementation of SignUP Page Frontend | ✅ | 100% |
+| Sprint 2 | Backend Authentication Implementation |  🔶 | 60% |
+| Sprint 2 | Implementation of UI for MainView |  🔶  | 20% |
+| Sprint 3 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
+| Sprint 3 | Collecting Data based on API Response  | ⛔️  | 0% |
+| Sprint 3 | Create UI for UserInfo Frontend | ⛔️  | 0% |
+|  |  |  |  |
+
+
+## Current Project Status Summary:   GREEN / AMBER / RED
+
+The project is close to complete, its Sprint 2 where the UI View of the MainScreen was discussed and finalized. Also, certain enhancement were made in the backend to build a robust backend for authentication. We will test everything on development and then we will update screenshots.
+
+## Team Status Summary:
+The team will start with the development of MainScreen and apart from it, the fitnessAPI will be tested thoroughly on POSTMAN to ensure that the response received from it is handled properly.
+
+## Team Goals for the upcoming week: 
+- Integration of MainScreen on the front end.
+- Collecting data based on the response given by FitnessAPI.
+
+
+## Individual Team Member Status:
+
+* **Tirth Patel**: Fixing bugs on the backend to make sure that authentication is working properly on web.
+    
+  **Next week:** Create the front end of MainScreen.
+
+* **Darshan Bhanushali**: Development of MainScreen UI on Mobile.
+
+  **Next week:** Continue Development of MainScreenUI on Mobile.
+
+
+## Past week team activities:
+
+Description of activities in the past week and who was involved
+
+* Working group meeting (ALL) 10/01/2023
+* Pair programming & debugging (Tirth & Darshan) 10/06/2023
+
+## Team Project Decisions:
+* Authentication technique changed from REST API to SDK.
+
+## Other Comments:
+No other comments
