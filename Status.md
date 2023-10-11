@@ -1,10 +1,10 @@
 # Project {FitnessConnect} Status Update
 | Sprint | Period | Completed % |
 |:--|:--|:--|
-| Sprint 1 | 2023-09-26 to 2023-10-03 | ✅ |
-| Sprint 2 | 2023-10-03 to 2023-10-10 | 🔶 |
-| Sprint 3 | 2023-10-11 to 2023-10-17 | ⛔️  |
-| Sprint 4 | 2023-10-18 to 2023-10-24 | ⛔️  |
+| Sprint 1 | 2023-10-04 to 2023-10-18 | 🔶 |
+| Sprint 2 | 2023-10-18 to 2023-11-01 | 🔶 |
+| Sprint 3 | 2023-11-01 to 2023-01-15 | ⛔️  |
+| Sprint 4 | 2023-11-15 to 2023-11-29 | ⛔️  |
 
 
 ## Major Project Feature Summary:
@@ -22,11 +22,11 @@
 |:--|:--|:--|:-- |
 | Sprint 1 | Implementation of Login Page Frontend | ✅ | 100%  |
 | Sprint 1 | Implementation of SignUP Page Frontend | ✅ | 100% |
-| Sprint 2 | Backend Authentication Implementation |  🔶 | 60% |
-| Sprint 2 | Implementation of UI for MainView |  🔶  | 20% |
-| Sprint 3 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
-| Sprint 3 | Collecting Data based on API Response  | ⛔️  | 0% |
-| Sprint 3 | Create UI for UserInfo Frontend | ⛔️  | 0% |
+| Sprint 1 | Backend Authentication Implementation |  🔶 | 60% |
+| Sprint 1 | Implementation of UI for MainView |  🔶  | 20% |
+| Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
+| Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% |
+| Sprint 2 | Create UI for UserInfo Frontend | ⛔️  | 0% |
 |  |  |  |  |
 
 
