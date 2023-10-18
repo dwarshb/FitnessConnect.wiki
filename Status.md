@@ -1,4 +1,3 @@
-# Project {FitnessConnect} Status Update
 | Sprint | Period | Completed % |
 |:--|:--|:--|
 | Sprint 1 | 2023-10-04 to 2023-10-18 | 🔶 |
