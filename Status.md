@@ -21,7 +21,7 @@
 | Sprint | Feature | Status | Completion Percentage |
 |:--|:--|:--|:-- |
 | Sprint 1 | Implementation of Login Page Frontend | ✅ | 100%  |
-| Sprint 1 | Implementation of SignUP Page Frontend | ✅ | 100% |
+| Sprint 1 | Implementation of Sign-up Page Frontend | ✅ | 100% |
 | Sprint 1 | Backend Authentication Implementation |  🔶 | 60% |
 | Sprint 1 | Implementation of UI for MainView |  🔶  | 20% |
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
@@ -54,13 +54,20 @@ The team will start with the development of MainScreen and apart from it, the fi
 
 * **Pratik Kadam**: Development on frontend and database connection to fetch data.
 
+  **Next week:**: Continue Development of database connection and data encryption.
+
+* **Ajay Kundu**: Development on frontend and database connection to fetch data.
+
+  **Next week: Continue pair programming practices and working on data encryption.
+
 
 ## Past week team activities:
 
-Description of activities in the past week and who was involved
+Description of activities in the past week and who was involved:
 
 * Working group meeting (ALL) 10/01/2023
 * Pair programming & debugging (Tirth & Darshan) 10/06/2023
+* Pair programming & debugging (Pratik & Ajay) 10/14/2023
 
 ## Team Project Decisions:
 * Authentication technique changed from REST API to SDK.
