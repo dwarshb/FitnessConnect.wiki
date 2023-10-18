@@ -58,7 +58,7 @@ The team will start with the development of MainScreen and apart from it, the fi
 
 * **Ajay Kundu**: Development on frontend and database connection to fetch data.
 
-  **Next week: Continue pair programming practices and working on data encryption.
+  **Next week:** Continue pair programming practices and working on data encryption.
 
 
 ## Past week team activities:
