@@ -32,7 +32,7 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is close to complete, its Sprint 2 where the UI View of the MainScreen was discussed and finalized. Also, certain enhancement were made in the backend to build a robust backend for authentication. We will test everything on development and then we will update screenshots.
+The project is in progress, its Sprint 2 where the UI View of the MainScreen was discussed and finalized. Also, certain enhancement were made in the backend to build a robust backend for authentication. We will test everything on development and then we will update screenshots.
 
 ## Team Status Summary:
 The team will start with the development of MainScreen and apart from it, the fitnessAPI will be tested thoroughly on POSTMAN to ensure that the response received from it is handled properly.
@@ -51,6 +51,8 @@ The team will start with the development of MainScreen and apart from it, the fi
 * **Darshan Bhanushali**: Development of MainScreen UI on Mobile.
 
   **Next week:** Continue Development of MainScreenUI on Mobile.
+
+* **Pratik Kadam**: Development on frontend and database connection to fetch data.
 
 
 ## Past week team activities:
