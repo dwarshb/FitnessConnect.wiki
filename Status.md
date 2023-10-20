@@ -52,14 +52,13 @@ The team will start with the development of MainScreen and apart from it, the fi
   **Next week:** Continue Development of MainScreenUI on Mobile.
 ![MainScreen](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG)
 
-* **Pratik Kadam**: Development on frontend and database connection to fetch data.
+* **Pratik Kadam**: Development on front end and database connection to fetch data.
 
   **Next week:**: Continue Development of database connection and data encryption.
 
-* **Ajay Kundu**: Create a UserView profile for web
+* **Ajay Kundu**: Creating a UserView profile for the web
 
-  **Next week:** Continue pair programming practices and working on data encryption.
-
+  **Next week:** Continue the same task and push some code.
 
 ## Past week team activities:
 
