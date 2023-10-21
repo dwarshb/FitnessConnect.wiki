@@ -23,6 +23,7 @@
 | Sprint 1 | Implementation of Sign-up Page Frontend | ✅ | 100% |
 | Sprint 1 | Backend Authentication Implementation |  🔶 | 80% |
 | Sprint 1 | Implementation of UI for MainView |  🔶  | 20% |
+| Sprint 2 | Wireframe for the generate exercise page |   🔶   | 10%
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% |
 | Sprint 2 | Create UI for UserInfo Frontend | ⛔️  | 0% |
@@ -52,9 +53,9 @@ The team will start with the development of MainScreen and apart from it, the fi
   **Next week:** Continue Development of MainScreenUI on Mobile.
 ![MainScreen](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG)
 
-* **Pratik Kadam**: Development on front end and database connection to fetch data.
+* **Pratik Kadam**: Working on wireframe for generate exercise view.
 
-  **Next week:**: Continue Development of database connection and data encryption.
+  **Next week**: Continue Development of wireframe and the frontend/backend for the same.
 
 * **Ajay Kundu**: Creating a UserView profile for the web
 
