@@ -1,4 +1,12 @@
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️
 | Sprint | Period | Completed % |
+
 |:--|:--|:--|
 | Sprint 1 | 2023-10-04 to 2023-10-18 | 🔶 |
 | Sprint 2 | 2023-10-18 to 2023-11-01 | 🔶 |
