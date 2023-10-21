@@ -79,6 +79,8 @@ Description of activities in the past week and who was involved:
 * Working group meeting (ALL) 10/01/2023
 * Pair programming & debugging (Tirth & Darshan) 10/06/2023
 * Pair programming & debugging (Pratik & Ajay) 10/14/2023
+* Group Discussion (ALL) 10/18/2023
+* Discussion regarding MainViewUI (ALL) 10/19/2023
 
 ## Team Project Decisions:
 * Authentication technique changed from REST API to SDK.
