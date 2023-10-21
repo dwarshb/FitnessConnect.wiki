@@ -5,10 +5,10 @@
 | Completed | ✅ |
 | In Progress | 🔶 |
 | Pending | ⛔️
-| Sprint | Period | Completed % |
+
 ## Progress
 
-|Sprint| Date | Symbol
+| Sprint | Period | Completed % |
 | Sprint 1 | 2023-10-04 to 2023-10-18 | 🔶 |
 |:--|:--|:--|
 
