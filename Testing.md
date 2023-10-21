@@ -21,7 +21,7 @@ This page describe the overview about our testing plans for the Fitness Connect 
 
 ### Security Testing:
 - Test for common security issues such as SQL injection, cross-site scripting (XSS), and authentication weaknesses.
-- Ensure secure handling of user data, including encryption.
+- Ensure secure handling of user data, which includes encryption.
 
 ## Testing Plans
 - Define test cases for each component and function in the codebase.
