@@ -83,9 +83,11 @@ Description of activities in the past week and who was involved:
 ## Team Project Decisions:
 * Authentication technique changed from REST API to SDK.
 
-## Other Comments:
-
 ## Outputs: 
-![MainScreen](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG)
+
+<img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG" height=350/>
+<img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/authentication_demo.gif"/>
+
+## Other Comments:
 
 No other comments
