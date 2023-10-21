@@ -4,8 +4,8 @@ This page gives brief overview about the technology stack such as programming la
 ## Technology Stack:
 
 ### Languages:
-- Frontend: HTML, CSS, JavaScript (for web) & Kotlin (for mobile)
-- Backend: Node.js
+- Frontend: HTML, CSS (Bootstrap), JavaScript (for web) & Kotlin (for mobile)
+- Backend: .Net 6
 - Database: Firebase
 - Messaging: CometChat or other third party services for real-time chat
 
