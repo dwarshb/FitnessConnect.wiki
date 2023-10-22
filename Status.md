@@ -35,7 +35,7 @@
 | Sprint 1 + Sprint 2 | Backend Authentication Implementation (Web) |  🔶 | 80% | [Link](https://github.com/dwarshb/FitnessConnect/issues/3) |
 | Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  🔶  | 50% | [Link](https://github.com/dwarshb/FitnessConnect/issues/4) |
 | Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 20% | [Link](https://github.com/dwarshb/FitnessConnect/issues/7) |
-| Sprint 2 | Wireframe for the generate exercise page |   🔶   | 10% | [Link](https://github.com/dwarshb/FitnessConnect/issues/12) |
+| Sprint 2 | Wireframe for the generate exercise page |   🔶   | 50% | [Link](https://github.com/dwarshb/FitnessConnect/issues/12) |
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/15) |
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/11) |
 | Sprint 2 | Create UI for UserInfo Frontend (Web) | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/10) |
