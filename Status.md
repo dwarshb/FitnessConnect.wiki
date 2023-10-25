@@ -43,6 +43,8 @@
 | Sprint 3| Functionality of Sign Up page. | ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/17) |  
 | Sprint 3| Functionality of Login Page| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/16) | 
 | Sprint 3| Contact Us Page Functionality| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/19) | 
+| Sprint 3| Functionality of Reset Password. Profile Image Upload/Change.| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/20) | 
+| Sprint 3| UI for Nav Bar and Side Bar and Footer| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/21) | 
 | | | | | | |
 | | | | | | |
 
@@ -57,13 +59,16 @@ The team will start with the development of MainScreen and apart from it, the fi
 ## Team Goals for the upcoming week: 
 - Integration of MainScreen on the front end.
 - Collecting data based on the response given by FitnessAPI.
+- Chat Module will be added its UI and functionality according to requirements.
+- Forgot Password, User Profile Update.
+- Designing Contact Us and About Us Pages.
 
 
 ## Individual Team Member Status:
 
-* **Tirth Patel**: Fixing bugs on the backend to make sure that authentication is working properly on web.
+* **Tirth Patel**: Fixing bugs on the backend to make sure that authentication is working properly on web. Created Profile Page, Reset Password, Login and Sign up page functionality, Profile Picture change/upload, UI for Sidebar and NavBar.
     
-  **Next week:** Create the front end of MainScreen.
+  **Next week:** Create the front end of MainScreen. Create Web Chat Module with its Functionality.
 
 * **Darshan Bhanushali**: Development of MainScreen UI on Mobile.
 
