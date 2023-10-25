@@ -74,9 +74,9 @@ The team will start with the development of MainScreen and apart from it, the fi
 
   **Next week:** Continue Development of MainScreenUI on Mobile.
 
-* **Pratik Kadam**: Working on wireframe for generate exercise view.
+* **Pratik Kadam**: Created the visual mockup for generate exercise view web page.
 
-  **Next week**: Continue Development of wireframe and the frontend/backend for the same.
+  **Next week**: Continue Development of the mockup and the frontend/backend for the same.
 
 * **Ajay Kundu**: Creating a UserView profile for the web
 
@@ -99,7 +99,6 @@ Description of activities in the past week and who was involved:
 
 <img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG" height=350/>
 <img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/authentication_demo.gif"/>
-<img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/generate_exercise.png"/>
 
 ## Other Comments:
 
