@@ -99,6 +99,8 @@ Description of activities in the past week and who was involved:
 
 <img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/MainView_Wireframe.PNG" height=350/>
 <img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/authentication_demo.gif"/>
+<img src="https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Frame 42.png"/>
+
 
 ## Other Comments:
 
