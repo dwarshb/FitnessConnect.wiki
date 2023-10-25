@@ -38,7 +38,7 @@
 | Sprint 2 | Wireframe for the generate exercise page |   🔶   | 50% | [Link](https://github.com/dwarshb/FitnessConnect/issues/12) |
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/15) |
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/11) |
-| Sprint 2 | Create UI for UserInfo Frontend (Web) | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/10) |
+| Sprint 2 | Create UI for UserInfo Frontend (Web) | ✅  | 100% | [Link](https://github.com/dwarshb/FitnessConnect/issues/10) |
 | Sprint 3 | Create UI for Profile Page and Reset password Page | ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/18) |
 | Sprint 3| Functionality of Sign Up page. | ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/17) |  
 | Sprint 3| Functionality of Login Page| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/16) | 
