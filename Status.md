@@ -39,12 +39,17 @@
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/15) |
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/11) |
 | Sprint 2 | Create UI for UserInfo Frontend (Web) | ⛔️  | 0% | [Link](https://github.com/dwarshb/FitnessConnect/issues/10) |
-|  |  |  |  |
+| Sprint 3 | Create UI for Profile Page and Reset password Page | ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/18) |
+| Sprint 3| Functionality of Sign Up page. | ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/17) |  
+| Sprint 3| Functionality of Login Page| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/16) | 
+| Sprint 3| Contact Us Page Functionality| ✅ | 100%  | [Link](https://github.com/dwarshb/FitnessConnect/issues/19) | 
+| | | | | | |
+| | | | | | |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in progress, its Sprint 2 where the UI View of the MainScreen was discussed and finalized. Also, certain enhancement were made in the backend to build a robust backend for authentication. We will test everything on development and then we will update screenshots.
+The project is in progress, it's Sprint 2 where the UI View of the MainScreen was discussed and finalized. Also, certain enhancements were made in the backend to build a robust backend for authentication. We will test everything on development and then we will update screenshots.
 
 ## Team Status Summary:
 The team will start with the development of MainScreen and apart from it, the fitnessAPI will be tested thoroughly on POSTMAN to ensure that the response received from it is handled properly.
