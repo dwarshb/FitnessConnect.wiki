@@ -18,4 +18,4 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 
 ## Working Team Meetings
 
- Every Wednesday 5 to 6 pm. We will be using the Github Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
+ Every Wednesday 5 to 6 pm.  We will define a clear purpose for the meeting and create an agenda outlining the topics to be discussed. We will be using the Github Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
