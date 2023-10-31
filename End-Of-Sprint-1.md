@@ -26,4 +26,7 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in progress, it's Sprint 2 where the UI View of the MainScreen will discussed and finalized. Also, certain enhancements were made in the backend to build a robust backend for authentication. We think we are in Amber position.
+The project is in progress, it's Sprint 2 where the UI View of the MainScreen will discussed and finalized. Also, certain enhancements were made in the backend to build a robust backend for authentication. We think we are in Amber's position.
+
+## Team Status Summary:
+We will start with the collection of data based on the API response and also, Test FitnessAPI on PostMan to generate the Model.
