@@ -26,4 +26,4 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in progress, it's Sprint 2 where the UI View of the MainScreen will discussed and finalized. Also, certain enhancements were made in the backend to build a robust backend for authentication. 
+The project is in progress, it's Sprint 2 where the UI View of the MainScreen will discussed and finalized. Also, certain enhancements were made in the backend to build a robust backend for authentication. We think we are in Amber position.
