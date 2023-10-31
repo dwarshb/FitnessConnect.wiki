@@ -52,3 +52,13 @@ The team will start for Collecting Data based on API Response and also for the C
 * **Pratik**:
 
 * **Ajay Kundu**:
+
+## Past week team activities:
+
+Description of activities in the past week and who was involved:
+
+* Working group meeting (ALL) 10/26/2023
+* Pair programming (Tirth & Darshan) 10/27/2023
+* Paired for wiki update and also for presentation (Pratik & Ajay) 10/29/2023
+* Group Discussion (ALL) 10/1826/2023
+* Discussion regarding UI for the Nav bar sidebar and footer and also about the demo and presentation. (ALL) 10/30/2023
