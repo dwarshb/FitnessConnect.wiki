@@ -6,11 +6,13 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 ## Team Roles
 
 - **Project Manager**: Darshan Bhanushali
-- **Development Lead**: Pratik Kadam Tirath Patel
+- **Development Lead**: Tirath Patel
 - **Test Lead**: Ajay Kundu 
 - **Developers**: Darshan Bhanushali, Pratik Kadam, Ajay Kundu, Tirath Patel
 - **Requirements Engineer**: Ajay Kundu, Tirath Patel
 - **Architecture**: Ajay Kundu
+- **Risk Management**: Ajay Kundu and Prateek
+- **Content Writer**: Prateek and Ajay Kundu
 
 ## Team Communications Plan
-We will be using Github Kanban board to maintain the tasks assigned to each team members. Also we will be using Canvas Team Discussion to discuss about our projects.
+We will be using the Github Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
