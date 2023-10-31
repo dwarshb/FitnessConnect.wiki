@@ -16,15 +16,6 @@
 | Sprint 4 | 2023-11-15 to 2023-11-29 | ⛔️  |
 
 
-## Major Project Feature Summary:
-
-| Status | Symbol | 
-|:--|:--|
-| Completed | ✅ |
-| In Progress | 🔶 |
-| Pending | ⛔️ |
-
-
 **Major Project Feature % completed to date**
 
 | Sprint | Feature | Status | Completion Percentage | Link |
