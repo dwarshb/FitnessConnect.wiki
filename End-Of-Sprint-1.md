@@ -41,9 +41,12 @@ We will start with the collection of data based on the API response and also, Te
 ## Individual Team Member Status:
 
 * **Tirth Patel**: Fixing bugs on the backend to make sure that authentication is working properly on web.
+
   **Next week:** Create UI for Profile Page and Reset password Page
 
 * **Darshan Bhanushali**: Development of MainScreen UI on Mobile.
+
+   **Next week:** Continue Development of MainScreenUI on Mobile
 
 * **Pratik Kadam**: Created the visual mockup for generate exercise view web page.
 
