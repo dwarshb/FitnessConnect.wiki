@@ -18,6 +18,7 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 
 ## Working Team Meetings
 
- Every Wednesday from 5 to 6 pm.  We will define a clear purpose for the meeting and create an agenda outlining the topics to be discussed. 
+- Every Wednesday from 5 to 6 pm.
+  We will define a clear purpose for the meeting and create an agenda outlining the topics to be discussed. 
 Effective team meetings will be well-organized, and engaging, and result in clear action items, decisions, and a sense of progress towards team goals.
 We will be using the GitHub Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
