@@ -55,7 +55,7 @@ The team will start Collecting Data based on API Response and also for the Conta
  **Next week:**
 
 * **Ajay Kundu**: Will be pairing with Darshan In Testing.
-  **Next week:**: Collecting data for testing.
+  **Next week:** Collecting data for testing.
 
 ## Past week team activities:
 
