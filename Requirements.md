@@ -15,6 +15,6 @@ This page gives detailed information about the requirements and features to be i
 ### Fitness Feed:
    - Users can post updates about their fitness journey, including workout achievements, progress photos, and goals.
    - A feed displays posts from users you follow, creating a supportive and motivating environment.
-   - Users can comment on and like each other's posts, fostering engagement.
+   - Users can comment on and like each other's posts, fostering engagements.
 ### Health Metrics:
    - Integrate with fitness wearables and devices to track metrics like heart rate, steps, and calories burned.
