@@ -56,8 +56,6 @@ We will start with the collection of data based on the API response and also, Te
 
   **Next week:** Continue the same task.
 
-  **Next week:** Continue Development of MainScreenUI on Mobile
-
 ## Past week team activities:
 
 Description of activities in the past week and who was involved:
