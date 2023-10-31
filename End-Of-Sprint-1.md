@@ -64,3 +64,10 @@ Description of activities in the past week and who was involved:
 * Pair programming & debugging (Pratik & Ajay) 10/15/2023
 * Group Discussion (ALL) 10/16/2023
 
+## Team Project Decisions:
+* Authentication technique changed from REST API to SDK.
+
+## Other Comments:
+
+No other comments
+
