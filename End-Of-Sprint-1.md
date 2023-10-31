@@ -32,3 +32,25 @@ The project is in progress, it's Sprint 2 where the UI View of the MainScreen wi
 We will start with the collection of data based on the API response and also, Test FitnessAPI on PostMan to generate the Model.
 
 ## Team Goals for the upcoming week:
+- Implementation of MainView UI in Mobile Applications.
+- Wireframe for the generated exercise page.
+- Design Wireframe UI for MainView.
+- Backend Authentication Implementation (Web)
+- Collecting Data based on API Response.
+
+## Individual Team Member Status:
+
+* **Tirth Patel**: Fixing bugs on the backend to make sure that authentication is working properly on web.
+  **Next week:** Create UI for Profile Page and Reset password Page
+
+* **Darshan Bhanushali**: Development of MainScreen UI on Mobile.
+
+* **Pratik Kadam**: Created the visual mockup for generate exercise view web page.
+
+  **Next week**: Continue Development of the mockup and the frontend/backend for the same.
+
+* **Ajay Kundu**: Creating a UserView profile for the web
+
+  **Next week:** Continue the same task.
+
+  **Next week:** Continue Development of MainScreenUI on Mobile
