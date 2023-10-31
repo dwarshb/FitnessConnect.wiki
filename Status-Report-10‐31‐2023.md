@@ -62,3 +62,6 @@ Description of activities in the past week and who was involved:
 * Paired for wiki update and also for presentation (Pratik & Ajay) 10/29/2023
 * Group Discussion (ALL) 10/1826/2023
 * Discussion regarding UI for the Nav bar sidebar and footer and also about the demo and presentation. (ALL) 10/30/2023
+
+## Team Project decisions:
+* No changes since last week.
