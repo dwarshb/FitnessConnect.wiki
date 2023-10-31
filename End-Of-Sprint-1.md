@@ -18,6 +18,7 @@
 | Backend Authentication Implementation (Mobile) | ✅ | 100% |
 | Backend Authentication Implementation (Web) |  🔶 | 80% |
 | Implementation of MainView UI in Mobile Application | 🔶 | 20% |
+| Wireframe for the generate exercise page |   🔶   | 50% |
 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
 | Collecting Data based on API Response  | ⛔️  | 0% |
 ||||
