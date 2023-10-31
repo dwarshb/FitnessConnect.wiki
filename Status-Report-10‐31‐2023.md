@@ -43,3 +43,12 @@ The team will start for Collecting Data based on API Response and also for the C
 - Functionality of login page.
 - Functionality of signup page. Create the table and make password hash and other user securities.
 - Functionality of reset password. Profile Image Upload/Change.
+
+## Individual Team Member Status:
+* **Tirth Patel**:
+
+* **Darshan**:
+
+* **Pratik**:
+
+* **Ajay Kundu**:
