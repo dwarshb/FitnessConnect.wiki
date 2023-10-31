@@ -22,3 +22,13 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
   We will define a clear purpose for the meeting and create an agenda outlining the topics to be discussed. 
 Effective team meetings will be well-organized, and engaging, and result in clear action items, decisions, and a sense of progress towards team goals.
 We will be using the GitHub Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
+
+## Issue Meetings
+
+- The main purpose of an issues meeting is to pinpoint and recognize the various issues, obstacles, or concerns that the team is currently facing. Team members will be encouraged to openly express their concerns or highlight areas where they are encountering difficulties.
+- Once issues have been identified, the team will engages in in-depth discussions about each problem. These discussions can involve brainstorming, analyzing root causes, and considering potential solutions.
+- The team will prioritizes the identified problems based on their importance and potential consequences.
+
+# Issue meetings timing 
+
+- The meetings will be on Friday, Sunday and on Tuesday.
