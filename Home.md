@@ -36,3 +36,10 @@ We will be using the GitHub Kanban board to maintain the tasks assigned to each 
 ## Status Meetings
 
 -On Tuesday, Friday and Monday.
+
+## Timeline and Milestones
+
+In total, there will be 4 sprints in which we will complete different tasks and by the end, we will finish all the tasks. These sprints are estimated will change from time to time because of teamwork.
+- Sprint 1: The Target of Sprint 1 is to complete the Authentication Model which includes SignUp or Login Page on the web and for mobile Phone Authentication and Google Login.
+
+- Sprint 2: The Target of Sprint 2 is to complete the MainView UI and feature that helps the user by recommending the exercise based on their type and requirements. Also, UserProfile View should be completed where the user can edit his profile details.
