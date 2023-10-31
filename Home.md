@@ -16,4 +16,6 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 
 ## Team Communications Plan
 
+## Working Team Meetings
+
  Every Wednesday 5 to 6 pm. We will be using the Github Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
