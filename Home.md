@@ -29,7 +29,7 @@ We will be using the GitHub Kanban board to maintain the tasks assigned to each 
 - Once issues have been identified, the team will engage in in-depth discussions about each problem. These discussions can involve brainstorming, analyzing root causes, and considering potential solutions.
 - The team will prioritize the identified problems based on their importance and potential consequences.
 
-## Issue meetings timing 
+## Issue meeting timing 
 
 - The meetings will be on Friday, Sunday, and on Tuesday.
 
@@ -43,3 +43,7 @@ In total, there will be 4 sprints in which we will complete different tasks and 
 - Sprint 1: The Target of Sprint 1 is to complete the Authentication Model which includes SignUp or Login Page on the web and for mobile Phone Authentication and Google Login.
 
 - Sprint 2: The Target of Sprint 2 is to complete the MainView UI and feature that helps the user by recommending the exercise based on their type and requirements. Also, UserProfile View should be completed where the user can edit his profile details.
+
+- Sprint 3: Functionality of Sign Up page, Functionality of Reset Password. Profile Image Upload/Change and UI for Nav Bar and Side Bar and Footer.
+
+- Sprint 4: We will update after deciding.
