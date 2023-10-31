@@ -26,9 +26,9 @@ We will be using the GitHub Kanban board to maintain the tasks assigned to each 
 ## Issue Meetings
 
 - The main purpose of an issues meeting is to pinpoint and recognize the various issues, obstacles, or concerns that the team is currently facing. Team members will be encouraged to openly express their concerns or highlight areas where they are encountering difficulties.
-- Once issues have been identified, the team will engages in in-depth discussions about each problem. These discussions can involve brainstorming, analyzing root causes, and considering potential solutions.
-- The team will prioritizes the identified problems based on their importance and potential consequences.
+- Once issues have been identified, the team will engage in in-depth discussions about each problem. These discussions can involve brainstorming, analyzing root causes, and considering potential solutions.
+- The team will prioritize the identified problems based on their importance and potential consequences.
 
-# Issue meetings timing 
+## Issue meetings timing 
 
-- The meetings will be on Friday, Sunday and on Tuesday.
+- The meetings will be on Friday, Sunday, and on Tuesday.
