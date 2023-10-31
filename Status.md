@@ -71,7 +71,7 @@ The team will start with the development of MainScreen and apart from it, the fi
 
 * **Ajay Kundu**: Creating a UserView profile for the web
 
-  **Next week:** Continue the same task and push some code.
+  **Next week:** Continue the same task.
 
 ## Past week team activities:
 
