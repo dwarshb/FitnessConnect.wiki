@@ -32,16 +32,16 @@
 | | | | | 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is in progress.
+The project is in progress. We think we are in Amber status.
 
 ## Team Status Summary:
 
-The team will start for Collecting Data based on API Response and also for the Contact US page functionality.
+The team will start Collecting Data based on API Response and also for the Contact US page functionality.
 
 ## Team Goals for the upcoming week:
 - UI for the Nav bar sidebar and footer.
 - Functionality of login page.
-- Functionality of signup page. Create the table and make password hash and other user securities.
+- Functionality of the signup page. Create the table and make password hash and other user securities.
 - Functionality of reset password. Profile Image Upload/Change.
 
 ## Individual Team Member Status:
