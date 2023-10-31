@@ -32,3 +32,7 @@ We will be using the GitHub Kanban board to maintain the tasks assigned to each 
 ## Issue meetings timing 
 
 - The meetings will be on Friday, Sunday, and on Tuesday.
+
+## Status Meetings
+
+-On Tuesday, Friday and Monday.
