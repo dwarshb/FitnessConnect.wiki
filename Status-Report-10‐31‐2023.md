@@ -65,3 +65,6 @@ Description of activities in the past week and who was involved:
 
 ## Team Project decisions:
 * No changes since last week.
+
+## Other Comments:
+* No Comments.
