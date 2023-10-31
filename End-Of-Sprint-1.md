@@ -30,3 +30,5 @@ The project is in progress, it's Sprint 2 where the UI View of the MainScreen wi
 
 ## Team Status Summary:
 We will start with the collection of data based on the API response and also, Test FitnessAPI on PostMan to generate the Model.
+
+## Team Goals for the upcoming week:
