@@ -69,7 +69,7 @@ The team will start with the development of MainScreen and apart from it, the fi
 
   **Next week**: Continue Development of the mockup and the frontend/backend for the same.
 
-* **Ajay Kundu**: Creating a UserView profile for the web
+* **Ajay Kundu**: Contribute in developing.
 
   **Next week:** Continue the same task.
 
