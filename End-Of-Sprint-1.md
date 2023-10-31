@@ -1,0 +1,24 @@
+## Date: 2023-10-11--2023-10-17
+
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️
+
+**Major Project Feature % completed to date**
+
+| Feature | Status | Completion Percentage |
+|:--|:--|:--|
+| Create UI for UserInfo Frontend (Web) | ✅  | 100% |
+| Implementation of Login Page Frontend | ✅ | 100%  |
+| Implementation of Sign-up Page Frontend | ✅ | 100% |
+| Backend Authentication Implementation (Mobile) | ✅ | 100% |
+| Backend Authentication Implementation (Web) |  🔶 | 80% |
+| Implementation of MainView UI in Mobile Application | 🔶 | 20% |
+| Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% |
+| Collecting Data based on API Response  | ⛔️  | 0% |
+||||
+||||
