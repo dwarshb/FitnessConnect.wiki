@@ -12,7 +12,6 @@
 
 | Sprint | Feature | Status | Completion Percentage |
 |:--|:--|:--|:--|:--|
-
 | Sprint 2 | Create UI for UserInfo Frontend (Web) | ✅  | 100% | 
 | Sprint 3 | Create UI for Profile Page and Reset password Page | ✅ | 100%  | 
 | Sprint 3| Functionality of Sign Up page. | ✅ | 100%  |   
