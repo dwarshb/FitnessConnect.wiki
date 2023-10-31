@@ -39,7 +39,7 @@ The project is in progress.
 The team will start for Collecting Data based on API Response and also for the Contact US page functionality.
 
 ## Team Goals for the upcoming week:
-  -UI for Nav bar sidebar and footer
-  -Functionality of login page
+  -UI for Nav bar sidebar and footer.
+  -Functionality of login page.
   -Functionality of signup page. Create table and make password hash and other user securities.
   -Functionality of reset password. Profile Image Upload/Change.
