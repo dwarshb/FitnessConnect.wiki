@@ -29,3 +29,5 @@
 | Sprint 3 | UI for Nav bar and Side Bar and Footer | 🔶  | 5% | 
 | Sprint 3 | Functionality of reset password. Profile Image upload/change | 🔶 | 10% | 
 | Sprint 3 | Contact US page Functionality | ⛔️ | 0 % | 
+| | | | | | |
+| | | | | | |
