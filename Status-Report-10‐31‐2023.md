@@ -30,3 +30,6 @@
 | Sprint 3 | Contact US page Functionality | ⛔️ | 0 % | 
 | | | | | 
 | | | | | 
+## Current Project Status Summary:   GREEN / AMBER / RED
+
+The project is in progress.
