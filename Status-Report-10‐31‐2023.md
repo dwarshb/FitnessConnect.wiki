@@ -46,12 +46,16 @@ The team will start Collecting Data based on API Response and also for the Conta
 
 ## Individual Team Member Status:
 * **Tirth Patel**:
+  **Next week:**
 
 * **Darshan**:
+ **Next week:**
 
 * **Pratik**:
+ **Next week:**
 
-* **Ajay Kundu**:
+* **Ajay Kundu**: Will be pairing with Darshan In Testing.
+  **Next week:**: Collecting data for testing.
 
 ## Past week team activities:
 
