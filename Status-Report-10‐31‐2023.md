@@ -33,3 +33,7 @@
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
 The project is in progress.
+
+## Team Status Summary:
+
+The team will start for Collecting Data based on API Response and also for the Contact US page functionality.
