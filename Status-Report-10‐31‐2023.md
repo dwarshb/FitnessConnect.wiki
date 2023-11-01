@@ -45,19 +45,19 @@ The team will start Collecting Data based on API Response and also for the Conta
 - Functionality of reset password. Profile Image Upload/Change.
 
 ## Individual Team Member Status:
-* **Tirth Patel**:
+* **Tirth Patel**:Working on Sign up page functionality, Profile Picture change/upload, UI for Sidebar and NavBar.
 
-  **Next week:**
+  **Next week:**  Create the front end of MainScreen. Create Web Chat Module with its Functionality
 
-* **Darshan**:
+* **Darshan**: Development of MainScreen UI on Mobile.
 
- **Next week:**
+ **Next week:** Continue Development of MainScreenUI on Mobile.
 
 * **Pratik**: Worked on the documentation and developing the generate exercise page.
 
  **Next week:** Development with API response to fetch better results based on the filters.
 
-* **Ajay Kundu**: Will be pairing with Darshan In Testing.
+* **Ajay Kundu**: Will be pairing with Darshan In Testing. Also, worked on the documentation with Pratik
 
   **Next week:** Collecting data for testing.
 
