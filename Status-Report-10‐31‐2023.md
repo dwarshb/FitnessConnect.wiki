@@ -53,9 +53,9 @@ The team will start Collecting Data based on API Response and also for the Conta
 
  **Next week:**
 
-* **Pratik**:
+* **Pratik**: Worked on the documentation and developing the generate exercise page.
 
- **Next week:**
+ **Next week:** Development with API response to fetch better results based on the filters.
 
 * **Ajay Kundu**: Will be pairing with Darshan In Testing.
 
