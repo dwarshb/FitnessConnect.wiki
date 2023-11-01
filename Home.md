@@ -56,6 +56,3 @@ In total, there will be 4 sprints in which we will complete different tasks and 
 
 - Device Compatibility: Ensuring that the application works well on various devices, operating systems, and screen sizes can be a technical challenge. Compatibility issues may lead to a poor user experience
 
-## Assumptions
-
-- All the assumptions will be stated here.
