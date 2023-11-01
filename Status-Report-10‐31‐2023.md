@@ -12,23 +12,16 @@
 
 | Sprint | Feature | Status | Completion Percentage |
 |:--|:--|:--|:--|
-| Sprint 2 | Create UI for UserInfo Frontend (Web) | ✅  | 100% | 
-| Sprint 3 | Create UI for Profile Page and Reset password Page | ✅ | 100%  | 
-| Sprint 3| Functionality of Sign Up page. | ✅ | 100%  |   
-| Sprint 3| Functionality of Login Page| ✅ | 100%  |  
-| Sprint 3| Contact Us Page Functionality| ✅ | 100%  |  
-| Sprint 3| Functionality of Reset Password. Profile Image Upload/Change.| ✅ | 100%  |  
-| Sprint 3| UI for Nav Bar and Side Bar and Footer| ✅ | 100%  |  
-| Sprint 1 + Sprint 2 | Backend Authentication Implementation (Web) |  🔶 | 80% | 
-| Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  🔶  | 50% | 
-| Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 20% | 
+| Sprint 1 + Sprint 2 | Backend Authentication Implementation (Web) |  ✅ | 100% | 
+| Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  ✅  | 100% | 
+| Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
 | Sprint 2 | Wireframe for the generate exercise page |   🔶   | 50% | 
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | 
+| Sprint 2 | Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | 
+| Sprint 3| Contact Us Page Functionality|  ⛔️  | 0%  |    
 | Sprint 3 | UI for Nav bar and Side Bar and Footer | 🔶  | 5% | 
 | Sprint 3 | Functionality of reset password. Profile Image upload/change | 🔶 | 10% | 
-| Sprint 3 | Contact US page Functionality | ⛔️ | 0 % | 
-| | | | | 
 | | | | | 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
@@ -40,8 +33,6 @@ The team will start Collecting Data based on API Response and also for the Conta
 
 ## Team Goals for the upcoming week:
 - UI for the Nav bar sidebar and footer.
-- Functionality of login page.
-- Functionality of the signup page. Create the table and make password hash and other user securities.
 - Functionality of reset password. Profile Image Upload/Change.
 
 ## Individual Team Member Status:
@@ -51,11 +42,11 @@ The team will start Collecting Data based on API Response and also for the Conta
 
 * **Darshan**: Development of MainScreen UI on Mobile.
 
- **Next week:** Continue Development of MainScreenUI on Mobile.
+  **Next week:** Continue Development of MainScreenUI on Mobile.
 
 * **Pratik**: Worked on the documentation and developing the generate exercise page.
 
- **Next week:** Development with API response to fetch better results based on the filters.
+  **Next week:** Development with API response to fetch better results based on the filters.
 
 * **Ajay Kundu**: Will be pairing with Darshan In Testing. Also, worked on the documentation with Pratik
 
