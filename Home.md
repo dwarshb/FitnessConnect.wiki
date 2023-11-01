@@ -52,6 +52,6 @@ In total, there will be 4 sprints in which we will complete different tasks and 
 
 - Data Security and Privacy: Fitness tracking applications will collect sensitive personal data, including health and fitness information. Protecting this data is crucial.
 
--Accuracy of Data: Users rely on the accuracy of the data recorded and analyzed by the app. Inaccurate or inconsistent data can lead to abandonment of the application.
+- Accuracy of Data: Users rely on the accuracy of the data recorded and analyzed by the app. Inaccurate or inconsistent data can lead to abandonment of the application.
 
 - Device Compatibility: Ensuring that the application works well on various devices, operating systems, and screen sizes can be a technical challenge. Compatibility issues may lead to a poor user experience
