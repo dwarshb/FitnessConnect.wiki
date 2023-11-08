@@ -22,6 +22,14 @@
 | Sprint 3| Contact Us Page Functionality|  ⛔️  | 0%  |    
 | Sprint 3 | UI for Nav bar and Side Bar and Footer | 🔶  | 20% | 
 | Sprint 3 | Functionality of reset password. Profile Image upload/change | 🔶 | 40% | 
+| Sprint 4 | UI for chat Module | ✅ | 100% | 
+| Sprint 4 | Functionality of Chat Module | ✅ | 100% | 
+| Sprint 4 | Basic UI changes for LogIn,SignUp Page | ✅ | 100% | 
+| Sprint 4 | Database management for ChatModule | ✅ | 100% | 
+| Sprint 5 | UI of the Home Page | ✅ | 100% | 
+| Sprint 5 | Functionality Fetching Apis from NinjasAPI for exercises | ✅ | 100% | 
+| Sprint 5 | Contact Us Page design changes | ✅ | 100% | 
+| Sprint 5 | Database configuration for Contact Us page with functionality | ✅ | 100% | 
 | | | | | 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
@@ -38,7 +46,7 @@ The team will start Collecting Data based on API Response and also for the Conta
 ## Individual Team Member Status:
 * **Tirth Patel**:Working on Sign up page functionality, Profile Picture change/upload, UI for Sidebar and NavBar.
 
-  **Next week:**  Continue development for more number of exercises in category.
+  **Next week:**  Continue development for more number of exercises in category. Continue to Admin Page and role permission management module.
 
 * **Darshan**: Continue Development of MainScreenUI on Mobile.
 
