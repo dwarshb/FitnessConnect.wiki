@@ -50,7 +50,8 @@ The team will start Collecting Data based on API Response and also for the Conta
   **Next week:** API response for exercises.
 
 * **Ajay Kundu**: Collecting data for testing.
-  **Next week:** Continue the same task to collect more data with different categories for different exercises.
+
+  **Next week**: Continue the same task to collect more data with different categories for different exercises.
 
 ## Past week team activities:
 
