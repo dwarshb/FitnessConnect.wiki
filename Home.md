@@ -46,7 +46,9 @@ In total, there will be 4 sprints in which we will complete different tasks and 
 
 - Sprint 3: Functionality of Sign Up page, Functionality of Reset Password. Profile Image Upload/Change and UI for Nav Bar and Side Bar and Footer.
 
-- Sprint 4: We will update after deciding.
+- Sprint 4: Functionality of Chat Module, UI for the chat Module, Learning how the Chat packages works.
+
+- Sprint 5: Main Page UI, API Ninjas Fetching Exeercise of User Choices, UI for Contact US Page, UI for Login and Sign Up Page Changes.
 
 ## Risks
 
