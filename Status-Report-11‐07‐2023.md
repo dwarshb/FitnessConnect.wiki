@@ -16,20 +16,16 @@
 | Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  ✅  | 100% | 
 | Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
 | Sprint 2 | Implementation of generate exercise page |   🔶   | 80% | 
-| Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | 
 | Sprint 2 | Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
-| Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | 
-| Sprint 3| Contact Us Page Functionality|  ⛔️  | 0%  |    
-| Sprint 3 | UI for Nav bar and Side Bar and Footer | 🔶  | 20% | 
+| Sprint 2 | Collecting Data based on API Response  | ⛔️  | 50% | 
 | Sprint 3 | Functionality of reset password. Profile Image upload/change | 🔶 | 40% | 
-| Sprint 4 | UI for chat Module | ✅ | 100% | 
-| Sprint 4 | Functionality of Chat Module | ✅ | 100% | 
-| Sprint 4 | Basic UI changes for LogIn,SignUp Page | ✅ | 100% | 
-| Sprint 4 | Database management for ChatModule | ✅ | 100% | 
-| Sprint 5 | UI of the Home Page | ✅ | 100% | 
-| Sprint 5 | Functionality Fetching Apis from NinjasAPI for exercises | ✅ | 100% | 
-| Sprint 5 | Contact Us Page design changes | ✅ | 100% | 
-| Sprint 5 | Database configuration for Contact Us page with functionality | ✅ | 100% | 
+| Sprint 3 | UI for chat Module | 🔶 | 80% | 
+| Sprint 3 | Functionality of Chat Module | 🔶 | 80% | 
+| Sprint 3 | Database management for ChatModule | 🔶 | 80% | 
+| Sprint 3 | UI of the Home Page | 🔶 | 80% | 
+| Sprint 3 | Functionality Fetching Apis from NinjasAPI for exercises | 🔶 | 80% | 
+| Sprint 3 | Contact Us Page design changes | 🔶 | 80% | 
+| Sprint 3 | Database configuration for Contact Us page with functionality | 🔶 | 80% | 
 | | | | | 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
@@ -44,14 +40,13 @@ The team will start Collecting Data based on API Response and also for the Conta
 - Functionality of reset password. Profile Image Upload/Change.
 
 ## Individual Team Member Status:
-* **Tirth Patel**:Working on Sign up page functionality, Profile Picture change/upload, UI for Sidebar and NavBar.
+* **Tirth Patel**:Worked on Generate Excercise Page.
 
-  **Next week:**  Continue development for more number of exercises in category. Continue to Admin Page and role permission management module.
+  **Next week:**  Continue development for Generate Excercise Page by adding more number of exercises in category. Continue to Admin Page and role permission management module.
 
-* **Darshan**: Continue Development of MainScreenUI on Mobile.
+* **Darshan**: Worked on Generate Excercise Page with Tirath.
 
-
-  **Next week:** Continue the development for mobile.
+  **Next week:** Continue the development for the same by collaborating with Tirath.
 
 * **Pratik**: Development with API response to fetch better results based on the filters.
 
@@ -73,6 +68,9 @@ Description of activities in the past week and who was involved:
 
 ## Team Project decisions:
 * No changes since last week.
+
+## Output
+![Generate Excercise Page](https://github.com/dwarshb/FitnessConnect/assets/32565650/d105cc17-ede4-4613-a872-f20e03ec9135)
 
 ## Other Comments:
 * No Comments
