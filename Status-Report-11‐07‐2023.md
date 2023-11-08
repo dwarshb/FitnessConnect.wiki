@@ -15,7 +15,7 @@
 | Sprint 1 + Sprint 2 | Backend Authentication Implementation (Web) |  ✅ | 100% | 
 | Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  ✅  | 100% | 
 | Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
-| Sprint 2 | Wireframe for the generate exercise page |   🔶   | 50% | 
+| Sprint 2 | Implementation of generate exercise page |   🔶   | 80% | 
 | Sprint 2 | Testing FitnessAPI on PostMan for generating Model | ⛔️  | 0% | 
 | Sprint 2 | Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
 | Sprint 2 | Collecting Data based on API Response  | ⛔️  | 0% | 
