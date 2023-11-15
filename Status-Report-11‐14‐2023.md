@@ -12,21 +12,19 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:--|
-| Backend Authentication Implementation (Web) |  ✅ | 100% | 
-| Design Wireframe UI for MainView |  ✅  | 100% | 
-| Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
-| Implementation of generate exercise page |   🔶   | 80% | 
-| Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
-| Collecting Data based on API Response  | ⛔️  | 50% | 
-| Functionality of reset password. Profile Image upload/change | 🔶 | 40% | 
-| UI for chat Module | 🔶 | 80% | 
-| Functionality of Chat Module | 🔶 | 80% | 
-| Database management for ChatModule | 🔶 | 80% | 
-| UI of the Home Page | 🔶 | 80% | 
-| Functionality Fetching Apis from NinjasAPI for exercises | 🔶 | 80% | 
-| Contact Us Page design changes | 🔶 | 80% | 
-| Database configuration for Contact Us page with functionality | 🔶 | 80% | 
-| | | | | 
+| Authentication (Web) |  ✅ | 100% | 
+| Dashboard (Web) |  ✅  | 100% | 
+| MainView (App) | 🔶 | 50% | 
+| Generate Exercise |   🔶   | 80% | 
+| User Profile Page (Web) |  🔶   | 80% | 
+| API Response  | ⛔️  | 70% | 
+| Update Login Credentials & Profile Image upload/change. | 🔶 | 60% | 
+| Chat Module | 🔶 | 80% | 
+| Database management | 🔶 | 80% | 
+| Home Page | 🔶 | 80% | 
+| Contact Us Page | 🔶 | 80% | 
+| Permission Management | 🔶 | 70% | 
+| | | | |  
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
 The project is in progress. We think we are in Amber status.
