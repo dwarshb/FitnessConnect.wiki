@@ -10,22 +10,22 @@
 
 **Major Project Feature % completed to date**
 
-| Sprint | Feature | Status | Completion Percentage |
-|:--|:--|:--|:--|
-| Sprint 1 + Sprint 2 | Backend Authentication Implementation (Web) |  ✅ | 100% | 
-| Sprint 1 + Sprint 2 | Design Wireframe UI for MainView |  ✅  | 100% | 
-| Sprint 2 | Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
-| Sprint 2 | Implementation of generate exercise page |   🔶   | 80% | 
-| Sprint 2 | Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
-| Sprint 2 | Collecting Data based on API Response  | ⛔️  | 50% | 
-| Sprint 3 | Functionality of reset password. Profile Image upload/change | 🔶 | 40% | 
-| Sprint 3 | UI for chat Module | 🔶 | 80% | 
-| Sprint 3 | Functionality of Chat Module | 🔶 | 80% | 
-| Sprint 3 | Database management for ChatModule | 🔶 | 80% | 
-| Sprint 3 | UI of the Home Page | 🔶 | 80% | 
-| Sprint 3 | Functionality Fetching Apis from NinjasAPI for exercises | 🔶 | 80% | 
-| Sprint 3 | Contact Us Page design changes | 🔶 | 80% | 
-| Sprint 3 | Database configuration for Contact Us page with functionality | 🔶 | 80% | 
+| Feature | Status | Completion Percentage |
+|:--|:--|:--|
+| Backend Authentication Implementation (Web) |  ✅ | 100% | 
+| Design Wireframe UI for MainView |  ✅  | 100% | 
+| Implementation of MainView UI in Mobile Application | 🔶 | 50% | 
+| Implementation of generate exercise page |   🔶   | 80% | 
+| Create UI for UserInfo Frontend (Web) |  🔶   | 80% | 
+| Collecting Data based on API Response  | ⛔️  | 50% | 
+| Functionality of reset password. Profile Image upload/change | 🔶 | 40% | 
+| UI for chat Module | 🔶 | 80% | 
+| Functionality of Chat Module | 🔶 | 80% | 
+| Database management for ChatModule | 🔶 | 80% | 
+| UI of the Home Page | 🔶 | 80% | 
+| Functionality Fetching Apis from NinjasAPI for exercises | 🔶 | 80% | 
+| Contact Us Page design changes | 🔶 | 80% | 
+| Database configuration for Contact Us page with functionality | 🔶 | 80% | 
 | | | | | 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
