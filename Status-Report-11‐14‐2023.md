@@ -46,9 +46,9 @@ The team will start Collecting Data based on API Response and also for the Conta
 
   **Next week:** Continue the development for the same by collaborating with Tirath.
 
-* **Pratik**: Development with Unit Test cases and updating architecture.
+* **Pratik**: Development with updating architecture.
 
-  **Next week:** Continue working on test cases.
+  **Next week:** Continue working on development and documentation.
 
 * **Ajay Kundu**: Continue the same task to collect more data with different categories for different exercises.
 
