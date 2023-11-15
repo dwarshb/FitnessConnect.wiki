@@ -52,19 +52,18 @@ The team will start Collecting Data based on API Response and also for the Conta
 
   **Next week:** Continue working on test cases.
 
-* **Ajay Kundu**: Collecting data for testing.
+* **Ajay Kundu**: Continue the same task to collect more data with different categories for different exercises.
 
-  **Next week**: Continue the same task to collect more data with different categories for different exercises.
-
+  **Next week**: Will help in testing.
 ## Past week team activities:
 
 Description of activities in the past week and who was involved:
 
-* Working group meeting (ALL) 11/02/2023
-* Pair programming (Tirth & Darshan) 11/03/2023
-* Pair programming (Pratik & Tirth) 11/05/2023
-* Group Discussion (ALL) 11/05/2023
-* Discussion regarding Collecting Data based on API Response. (ALL) 11/06/2023
+* Working group meeting (ALL) 11/06/2023
+* Pair programming (Tirth & Darshan) 11/07/2023
+* Pair programming (Pratik & Tirth) 11/07/2023
+* Group Discussion (ALL) 11/06/2023
+* Discussion regarding Collecting Data based on API Response. (ALL) 11/08/2023
 
 ## Team Project decisions:
 * No changes since last week.
