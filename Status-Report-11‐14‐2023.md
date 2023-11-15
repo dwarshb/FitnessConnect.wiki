@@ -17,7 +17,7 @@
 | MainView (App) | 🔶 | 50% | 
 | Generate Exercise |   🔶   | 80% | 
 | User Profile Page (Web) |  🔶   | 80% | 
-| API Response  | ⛔️  | 70% | 
+| API Response | 🔶 | 50% | 
 | Update Login Credentials & Profile Image upload/change. | 🔶 | 60% | 
 | Chat Module | 🔶 | 80% | 
 | Database management | 🔶 | 80% | 
