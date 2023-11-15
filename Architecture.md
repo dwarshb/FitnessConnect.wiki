@@ -31,7 +31,7 @@ This page gives brief overview about the technology stack such as programming la
 - Real-time chat and notifications are handled by the messaging service.
 - Integration with fitness APIs provides exercise data and metrics.
 - Data is securely stored in the Firebase database.
-![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/context(1).jpg)**Context View**
+![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Context.jpg)**Context View**
 ![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Container.jpg)**Container View**
 ![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Component.jpg)**Component View**
 
