@@ -68,6 +68,13 @@ Description of activities in the past week and who was involved:
 
 ## Output
 ![Generate Excercise Page](https://github.com/dwarshb/FitnessConnect/assets/32565650/d105cc17-ede4-4613-a872-f20e03ec9135)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(1).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(2).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(3).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(4).jpg)
+
+
+
 
 ## Other Comments:
 * No Comments
