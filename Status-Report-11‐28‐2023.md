@@ -50,9 +50,8 @@ The application is functioning as expected.
 
   **Next week:** Continue working on development and documentation.
 
-* **Ajay Kundu**: Continue the same task to collect more data with different categories for different exercises.
-
-  **Next week**: Will help in testing.
+* **Ajay Kundu**: Did testing.
+  **Next week**: Will be preparing for the presentation.
 ## Past week team activities:
 
 Description of activities in the past week and who was involved:
