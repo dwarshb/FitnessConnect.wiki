@@ -51,19 +51,20 @@ The application is functioning as expected.
   **Next week:** Continue working on development and documentation.
 
 * **Ajay Kundu**: Did testing.
+
   **Next week**: Will be preparing for the presentation.
 ## Past week team activities:
 
 Description of activities in the past week and who was involved:
 
 * Working group meeting (ALL) 11/06/2023
-* Pair programming (Tirth & Darshan) 11/07/2023
-* Pair programming (Pratik & Tirth) 11/07/2023
-* Group Discussion (ALL) 11/06/2023
-* Discussion regarding Collecting Data based on API Response. (ALL) 11/08/2023
-* Discussed hosting of the application to make it live. (ALL) 11/15/2023
-* Pair programming (Pratik & Tirth) 11/18/2023
-* Pair programming (Darshan & Ajay) 11/20/2023
+* Pair programming (Tirth & Darshan) 11/21/2023
+* Pair programming (Pratik & Tirth) 11/20/2023
+* Group Discussion (ALL) 11/23/2023
+* Discussion regarding Collecting Data based on API Response. (ALL) 11/19/2023
+* Discussed hosting of the application to make it live. (ALL) 11/16/2023
+* Pair programming (Pratik & Tirth) 11/16/2023
+* Pair programming (Darshan & Ajay) 11/24/2023
 
 ## Team Project decisions:
 * No changes since last week.
