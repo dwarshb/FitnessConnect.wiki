@@ -1,60 +1,83 @@
-# TrackFit (FitnessConnect)
+## Date: 2023-11-14--2023-11-28
 
-## Project Overview
-In an increasingly health-conscious world, staying fit and motivated is a challenge that many individuals face. To address this need, we propose the development of "FitnessConnect," a comprehensive fitness tracking and social platform. FitnessConnect will not only help users track their workouts and daily exercises but also connect with like-minded individuals, share their fitness journey, and find the motivation they need to achieve their fitness goals.
+## Major Project Feature Summary:
 
-## Team Roles
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️
 
-- **Project Manager**: Darshan Bhanushali
-- **Development Lead**: Tirath Patel
-- **Test Lead**: Ajay Kundu 
-- **Developers**: Darshan Bhanushali, Pratik Kadam, Ajay Kundu, Tirath Patel
-- **Requirements Engineer**: Ajay Kundu, Tirath Patel
-- **Architecture**: Ajay Kundu
-- **Risk Management**: Ajay Kundu and Prateek
-- **Content Writer**: Prateek and Ajay Kundu
+**Major Project Feature % completed to date**
 
-## Team Communications Plan
+| Feature | Status | Completion Percentage |
+|:--|:--|:--|
+| Authentication (Web) |  ✅ | 100% | 
+| Dashboard (Web) |  ✅  | 100% | 
+| MainView (App) | 🔶 | 90% | 
+| Generate Exercise |   🔶   | 90% | 
+| User Profile Page (Web) |  🔶   | 90% | 
+| API Response | 🔶 | 80% | 
+| Update Login Credentials & Profile Image upload/change. | 🔶 | 90% | 
+| Chat Module | 🔶 | 90% | 
+| Database management | 🔶 | 90% | 
+| Home Page | 🔶 | 90% | 
+| Contact Us Page | 🔶 | 90% | 
+| Permission Management | 🔶 | 90% | 
+| | | | |  
+## Current Project Status Summary:   GREEN / AMBER / RED
 
-## Working Team Meetings
+The project is in progress. We are in Green status.
 
-- Every Wednesday from 5 to 6 pm.
-  We will define a clear purpose for the meeting and create an agenda outlining the topics to be discussed. 
-Effective team meetings will be well-organized, and engaging, and result in clear action items, decisions, and a sense of progress towards team goals.
-We will be using the GitHub Kanban board to maintain the tasks assigned to each team member. Also, we will be using Canvas Team Discussion to discuss our projects.
+## Team Status Summary:
 
-## Issue Meetings
+The application is functioning as expected.
 
-- The main purpose of an issues meeting is to pinpoint and recognize the various issues, obstacles, or concerns that the team is currently facing. Team members will be encouraged to openly express their concerns or highlight areas where they are encountering difficulties.
-- Once issues have been identified, the team will engage in in-depth discussions about each problem. These discussions can involve brainstorming, analyzing root causes, and considering potential solutions.
-- The team will prioritize the identified problems based on their importance and potential consequences.
+## Team Goals for the upcoming week:
+- Quality Assurance.
+- Bug fixes, if any.
 
-## Issue meeting timing 
+## Individual Team Member Status:
+* **Tirth Patel**:Worked on Generate Excercise Page.
 
-- The meetings will be on Friday, Sunday, and on Tuesday.
+  **Next week:**  Continue development for the Generate Excercise Page by adding more number of exercises in the category. Continue to the Admin Page and role permission management module.
 
-## Status Meetings
+* **Darshan**: Worked on generating an Excercise Page with Tirath.
 
--On Tuesday, Friday and Monday.
+  **Next week:** Continue the development for the same by collaborating with Tirath.
 
-## Timeline and Milestones
+* **Pratik**: Worked on securing database connections, documentation for the final presentation and updating architecture.
 
-In total, there will be 4 sprints in which we will complete different tasks and by the end, we will finish all the tasks. These sprints are estimated will change from time to time because of teamwork.
-- Sprint 1: The Target of Sprint 1 is to complete the Authentication Model which includes SignUp or Login Page on the web and for mobile Phone Authentication and Google Login.
+  **Next week:** Continue working on development and documentation.
 
-- Sprint 2: The Target of Sprint 2 is to complete the MainView UI and feature that helps the user by recommending the exercise based on their type and requirements. Also, UserProfile View should be completed where the user can edit his profile details.
+* **Ajay Kundu**: Continue the same task to collect more data with different categories for different exercises.
 
-- Sprint 3: Functionality of Sign Up page, Functionality of Reset Password. Profile Image Upload/Change and UI for Nav Bar and Side Bar and Footer.
+  **Next week**: Will help in testing.
+## Past week team activities:
 
-- Sprint 4: Functionality of Chat Module, UI for the chat Module, Learning how the Chat packages works.
+Description of activities in the past week and who was involved:
 
-- Sprint 5: Main Page UI, API Ninjas Fetching Exeercise of User Choices, UI for Contact US Page, UI for Login and Sign Up Page Changes.
+* Working group meeting (ALL) 11/06/2023
+* Pair programming (Tirth & Darshan) 11/07/2023
+* Pair programming (Pratik & Tirth) 11/07/2023
+* Group Discussion (ALL) 11/06/2023
+* Discussion regarding Collecting Data based on API Response. (ALL) 11/08/2023
+* Discussed hosting of the application to make it live. (ALL) 11/15/2023
+* Pair programming (Pratik & Tirth) 11/18/2023
+* Pair programming (Darshan & Ajay) 11/20/2023
 
-## Risks
+## Team Project decisions:
+* No changes since last week.
 
-- Data Security and Privacy: Fitness tracking applications will collect sensitive personal data, including health and fitness information. Protecting this data is crucial.
+## Output
+![Generate Excercise Page](https://github.com/dwarshb/FitnessConnect/assets/32565650/d105cc17-ede4-4613-a872-f20e03ec9135)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(1).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(2).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(3).jpg)
+![Permission Management](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/permissions(4).jpg)
 
-- Accuracy of Data: Users rely on the accuracy of the data recorded and analyzed by the app. Inaccurate or inconsistent data can lead to abandonment of the application.
 
-- Device Compatibility: Ensuring that the application works well on various devices, operating systems, and screen sizes can be a technical challenge. Compatibility issues may lead to a poor user experience
 
+
+## Other Comments:
+* No Comments
