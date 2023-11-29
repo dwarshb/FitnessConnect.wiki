@@ -15,14 +15,14 @@
 | Authentication (Web) |  ✅ | 100% | 
 | Dashboard (Web) |  ✅  | 100% | 
 | MainView (App) | 🔶 | 90% | 
-| Generate Exercise |   🔶   | 90% | 
+| Generate Exercise |   ✅   | 100% | 
 | User Profile Page (Web) |  🔶   | 90% | 
-| API Response | 🔶 | 80% | 
+| API Response | ✅ | 100% | 
 | Update Login Credentials & Profile Image upload/change. | 🔶 | 90% | 
 | Chat Module | 🔶 | 90% | 
 | Database management | 🔶 | 90% | 
 | Home Page | 🔶 | 90% | 
-| Contact Us Page | 🔶 | 90% | 
+| Contact Us Page | ✅ | 100% | 
 | Permission Management | 🔶 | 90% | 
 | | | | |  
 ## Current Project Status Summary:   GREEN / AMBER / RED
@@ -38,13 +38,13 @@ The application is functioning as expected.
 - Bug fixes, if any.
 
 ## Individual Team Member Status:
-* **Tirth Patel**:Worked on Generate Excercise Page.
+* **Tirth Patel**:Worked on Admin Dashboard and permission for specific user based on their role.
 
-  **Next week:**  Continue development for the Generate Excercise Page by adding more number of exercises in the category. Continue to the Admin Page and role permission management module.
+  **Next week:**  Continue to the Admin Page and role permission management module.
 
-* **Darshan**: Worked on generating an Excercise Page with Tirath.
+* **Darshan**: Worked on hosting an application with Tirath.
 
-  **Next week:** Continue the development for the same by collaborating with Tirath.
+  **Next week:** Continue testing the live application and fixes the bugs related to library.
 
 * **Pratik**: Worked on securing database connections, documentation for the final presentation and updating architecture.
 
