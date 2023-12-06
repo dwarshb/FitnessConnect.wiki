@@ -22,6 +22,7 @@ This page gives brief overview about the technology stack such as programming la
 - Primarily used C# for back-end development.
 
 ## Libraries and Integration Patterns:
+
 -Signal R: Implemented Signal R for real-time communication in the chat module.
 -Entity Framework: Leveraged Entity Framework for object-relational mapping and database access.
 -Integration Patterns: Utilized RESTful APIs for seamless integration between microservices and external systems.
@@ -37,10 +38,13 @@ GitHub: Implemented GitHub for version control, branching strategies, and collab
 -Visual Studio Publish Wizard: Used for simplified deployment of the web app on Azure.
 
 ## Database Technologies:- 
+
 -MSSQL: Utilized Microsoft SQL Server for relational database management.
+
 -Azure SQL Database: Employed as a cloud-based, scalable database solution.
 
 ## Other Tools:
+
 -Postman: Utilized for API testing and integration validation.
 
 ### Tools:
