@@ -188,3 +188,32 @@ This page gives brief overview about the technology stack such as programming la
 - Users have access to modern web browsers and smartphones.
 - Users will have an internet connection for accessing FitnessConnect.
 - Third-party fitness APIs are available and can be integrated for exercise data.
+
+## Security:
+
+- Authentication and Authorization: Implemented authentication to ensure that only authorized users can access the application.
+
+- Utilized. NET's identity management system manages user identities, validates credentials, and grants access based on roles and permissions.
+
+- Identity Management: Leveraged identity management features provided by .NET, such as ASP.NET Identity or Azure Active Directory (if applicable).
+Stored user identity information securely, including hashed passwords and other relevant user details.
+
+- Secure Communication: Enabled HTTPS for secure communication between clients and the server, encrypting data in transit.
+Ensured that sensitive information, such as login credentials, is transmitted securely over the network.
+
+- Input Validation: Implemented proper input validation to prevent common security vulnerabilities like SQL injection and cross-site scripting (XSS).
+Validated and sanitized user inputs before processing them to protect against malicious input.
+
+- Authorization Checks: Performed authorization checks at both the server and client sides to ensure that users have the necessary permissions for requested actions.
+
+- Implemented role-based access control to restrict access to specific functionalities based on user roles.
+
+- Security Headers: Set up appropriate security headers in HTTP responses to enhance browser security.
+Headers such as Content Security Policy (CSP), Strict Transport Security (HSTS), and X-Content-Type-Options contribute to a more secure browsing experience.
+
+- Password Policies: Enforced strong password policies to ensure that robust passwords protect user accounts.
+Encouraged or enforced the use of a combination of uppercase and lowercase letters, numbers, and special characters.
+
+- Session Management: Implemented secure session management to prevent session-related vulnerabilities.
+Used secure, random session tokens and implemented session timeout policies
+
