@@ -90,9 +90,9 @@ This page gives brief overview about the technology stack such as programming la
 
 - User Authentication: Firebase Authentication for secure user authentication and authorization.
 
-### Architecture and Design:
+## Architecture and Design:
 
-## MVC Pattern:
+### MVC Pattern:
 
 -Model: Represents the application's data and business logic. Entities and data access logic are encapsulated within the model.
 
