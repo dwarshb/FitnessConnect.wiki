@@ -58,3 +58,18 @@ In total, there will be 4 sprints in which we will complete different tasks and 
 
 - Device Compatibility: Ensuring that the application works well on various devices, operating systems, and screen sizes can be a technical challenge. Compatibility issues may lead to a poor user experience
 
+### Security Measures:
+
+## Authentication Middleware:
+
+- Integrated authentication middleware in the ASP.NET Core pipeline for user identity verification.
+
+## Authorization Attributes:
+
+- Applied authorization attributes to controllers and actions for access control.
+
+## Secure Communication: 
+
+- Enabled HTTPS to encrypt data in transit, ensuring secure communication.
+
+
