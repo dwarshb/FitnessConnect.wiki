@@ -74,7 +74,11 @@ This page gives brief overview about the technology stack such as programming la
 
 - Postman for API testing
 
-### Infrastructure:
+## Infrastructure:
+
+-Deployed on Azure App Services for ease of management.
+
+-Engineered stability through redundancy and load balancing.
 
 - Cloud Hosting: Firebase Hosting or Amazon Web Services (AWS)
 
