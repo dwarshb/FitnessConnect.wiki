@@ -4,6 +4,7 @@ This page gives brief overview about the technology stack such as programming la
 ## Technology Stack:
 
 ### Languages:
+
 ## Development Tools:
 
 -IDE: Used Visual Studio as the primary integrated development environment (IDE) for C# development.
@@ -11,24 +12,35 @@ This page gives brief overview about the technology stack such as programming la
 -Version Control: Employed GitHub for source code management and collaboration.
 
 ## Platforms:-
+
 -Hosting Platform: Chose Microsoft Azure as the cloud hosting platform for deploying the fitness application.
+
 -Database Platform: Utilized Azure SQL Database for efficient and scalable data storage.
 
 ## Frameworks and Languages:
+
 -Back-end Framework: Developed the back end using ASP.NET Core, a robust and cross-platform framework.
+
 -Front-end Framework: Employed Bootstrap for responsive and mobile-friendly front-end development.
 
 ## Programming Language:
+
 - Primarily used C# for back-end development.
 
 ## Libraries and Integration Patterns:
 
 -Signal R: Implemented Signal R for real-time communication in the chat module.
+
 -Entity Framework: Leveraged Entity Framework for object-relational mapping and database access.
+
 -Integration Patterns: Utilized RESTful APIs for seamless integration between microservices and external systems.
--Development Languages: C#: Primary programming language for server-side development. HTML, CSS, JavaScript: Used for building the web-based user interface.
+
+-Development Languages: C#: Primary programming language for server-side development. HTML, CSS.
+
+-JavaScript: Used for building the web-based user interface.
 
 ### Source Code Management: 
+
 GitHub: Implemented GitHub for version control, branching strategies, and collaboration through pull requests.
 
 ## Build and Deployment Tools: 
@@ -48,27 +60,41 @@ GitHub: Implemented GitHub for version control, branching strategies, and collab
 -Postman: Utilized for API testing and integration validation.
 
 ### Tools:
+
 - Visual Studio Code (for development)
+
 - Git for version control
+
 - Postman for API testing
 
 ### Infrastructure:
+
 - Cloud Hosting: Firebase Hosting or Amazon Web Services (AWS)
+
 - Database Hosting: Firestore
 
 ## Solution Design:
 
 - Architecture: The system follows a modular architecture, with separate components for user management, workout planning, social networking, and fitness tracking.
+
 - Database: Firestore is used for storing user profiles, workout plans, social posts, and fitness data. It provides flexibility for schema changes and scalability.
+
 - Real-time Communication: Cometchat is a Saas platform that provides tools to build real-time chat and notifications, ensuring instant updates on user interactions.
+
 - User Authentication: Firebase Authentication for secure user authentication and authorization.
 
 ### High-level Context View, Container View, Component View:
+
 - Users interact with FitnessConnect through web and mobile applications.
+
 - Frontend communicates with backend services for user data, workout plans, and social features.
+
 - Real-time chat and notifications are handled by the messaging service.
+
 - Integration with fitness APIs provides exercise data and metrics.
+
 - Data is securely stored in the Firebase database.
+
 ![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Context(3).jpg)**Context View**
 ![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Container(3).jpg)**Container View**
 ![](https://github.com/dwarshb/FitnessConnect/blob/master/wiki_images/Component(3).jpg)**Component View**
