@@ -41,7 +41,14 @@ This page gives brief overview about the technology stack such as programming la
 
 ### Source Code Management: 
 
-GitHub: Implemented GitHub for version control, branching strategies, and collaboration through pull requests.
+## Implemented GitHub:-
+
+-Utilized GitHub for version control, issue tracking, and collaboration.
+
+-Employed feature branches and pull requests for controlled integration.
+
+-GitHub is also used to provide our progress, status and issues, and sprint management.
+
 
 ## Build and Deployment Tools: 
 
