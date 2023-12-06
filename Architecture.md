@@ -90,6 +90,40 @@ This page gives brief overview about the technology stack such as programming la
 
 - User Authentication: Firebase Authentication for secure user authentication and authorization.
 
+### Architecture and Design:
+
+## MVC Pattern:
+
+-Model: Represents the application's data and business logic. Entities and data access logic are encapsulated within the model.
+
+-View: Represents the user interface and presentation layer. Utilizes HTML, CSS, and JavaScript to render the client-side components.
+
+-Controller: Acts as an intermediary, handling user input and updating the model and view accordingly. C# code within the ASP.NET Core framework is employed for server-side controller logic.
+
+## Dependency Injection (DI):
+
+-Dependency Injection Container: Utilized a DI container to manage the injection of dependencies, improving modularity and testability.
+
+-Services and Components: Injected services and components, such as data access services or external API clients, into controllers or other dependent classes.
+
+## Identity Management:
+
+-Authentication and Authorization: Integrated ASP.NET Identity for managing user authentication and authorization.
+
+-User Management: Leveraged identity management to handle user registration, login, password recovery, and role-based access control.
+
+## Application Layers:
+
+## Presentation Layer (View): MVC Pattern:
+
+-Model: Represents the application's data and business logic. Entities and data access logic are encapsulated within the model.
+
+-View: Represents the user interface and presentation layer. Utilizes HTML, CSS, and JavaScript to render the client-side components.
+
+-Controller: Acts as an intermediary, handling user input and updating the model and view accordingly. C# code within the ASP.NET Core framework is employed for server-side controller logic.
+
+
+
 ### High-level Context View, Container View, Component View:
 
 - Users interact with FitnessConnect through web and mobile applications.
