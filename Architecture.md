@@ -39,9 +39,9 @@ This page gives brief overview about the technology stack such as programming la
 
 -JavaScript: Used for building the web-based user interface.
 
-### Source Code Management: 
+## Source Code Management: 
 
-## Implemented GitHub:-
+### Implemented GitHub:-
 
 -Utilized GitHub for version control, issue tracking, and collaboration.
 
