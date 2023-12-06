@@ -1,6 +1,27 @@
 ## Overview
 This page gives detailed information about the requirements and features to be integrated into Fitness Connect Project
 
+## Requirements:
+
+### Handle Requirements:
+
+- Approach: Employed an iterative development approach, involving continuous communication with stakeholders to gather, refine, and adapt requirements throughout the project lifecycle.
+
+- Impact: Enabled flexibility in responding to changing user needs and evolving project priorities.
+
+### Requirements artifact used: 
+
+- Artifacts Used: Utilized Requirements Specification documents, User Stories, and Use Cases to document and communicate project requirements.
+
+- Role: Served as a reference for development and testing teams, ensuring a shared understanding of the project objectives and functionalities.
+
+### Requirements Changed:
+
+- Artifacts Used: Utilized Requirements Specification documents, User Stories, and Use Cases to document and communicate project requirements.
+
+- Role: Served as a reference for development and testing teams, ensuring a shared understanding of the project objectives and functionalities.
+
+
 ## Features
 ### Workout Planner and Tracker:
    - Users can create personalized workout plans by selecting exercises from a library of options.
