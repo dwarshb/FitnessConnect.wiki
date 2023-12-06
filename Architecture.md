@@ -4,10 +4,44 @@ This page gives brief overview about the technology stack such as programming la
 ## Technology Stack:
 
 ### Languages:
-- Frontend: HTML, CSS (Bootstrap), JavaScript (for web) & Kotlin (for mobile)
-- Backend: .Net 6
-- Database: Firebase
-- Messaging: CometChat or other third party services for real-time chat
+## Development Tools:
+
+-IDE: Used Visual Studio as the primary integrated development environment (IDE) for C# development.
+
+-Version Control: Employed GitHub for source code management and collaboration.
+
+## Platforms:-
+-Hosting Platform: Chose Microsoft Azure as the cloud hosting platform for deploying the fitness application.
+-Database Platform: Utilized Azure SQL Database for efficient and scalable data storage.
+
+## Frameworks and Languages:
+-Back-end Framework: Developed the back end using ASP.NET Core, a robust and cross-platform framework.
+-Front-end Framework: Employed Bootstrap for responsive and mobile-friendly front-end development.
+
+## Programming Language:
+- Primarily used C# for back-end development.
+
+## Libraries and Integration Patterns:
+-Signal R: Implemented Signal R for real-time communication in the chat module.
+-Entity Framework: Leveraged Entity Framework for object-relational mapping and database access.
+-Integration Patterns: Utilized RESTful APIs for seamless integration between microservices and external systems.
+-Development Languages: C#: Primary programming language for server-side development. HTML, CSS, JavaScript: Used for building the web-based user interface.
+
+### Source Code Management: 
+GitHub: Implemented GitHub for version control, branching strategies, and collaboration through pull requests.
+
+## Build and Deployment Tools: 
+
+-GitHub: Configured CI/CD pipelines for automated builds and deployments.
+
+-Visual Studio Publish Wizard: Used for simplified deployment of the web app on Azure.
+
+## Database Technologies:- 
+-MSSQL: Utilized Microsoft SQL Server for relational database management.
+-Azure SQL Database: Employed as a cloud-based, scalable database solution.
+
+## Other Tools:
+-Postman: Utilized for API testing and integration validation.
 
 ### Tools:
 - Visual Studio Code (for development)
