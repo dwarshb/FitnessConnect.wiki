@@ -154,6 +154,35 @@ This page gives brief overview about the technology stack such as programming la
 - User Experience: The UI/UX must be responsive, intuitive, and visually appealing.
 - Data Privacy: User data is treated with the utmost privacy and compliance with relevant data protection regulations.
 
+## Deploying:
+
+- Azure Account Setup: Create an Azure account, using the Stevens account for this project.
+
+- Resource Group Creation: Set up a resource group in Azure to organize and manage related resources.
+
+- Web App Creation: Within the resource group, create a web app. Specify details such as app name, .NET version, and zone during creation.
+
+- SQL Server Setup: Under the same resource group, create an SQL server in Azure.
+
+- SQL Database Creation: Create an SQL Database under the resource group. Link the database to the SQL Server previously set up in Azure.
+
+- Visual Studio 2022: Open Visual Studio 2022.
+
+- Project Preparation: Clean and rebuild the project in Visual Studio.
+
+- Publishing Setup: Right-click on the project and select the "Publish" option.
+
+- Publishing Wizard: In the wizard, choose Azure as the publishing option.
+
+- App Service Selection: Select the App Service created in Azure under the specified resource group.
+
+- SQL Server Configuration: Choose the SQL Azure Server previously set up in Azure.
+
+- Web App Publication: Publish the web app from Visual Studio.
+
+- Browser Opening: After successful publishing, the web app will automatically open in the browser.
+
+
 ## Assumptions:
 
 - Users have access to modern web browsers and smartphones.
