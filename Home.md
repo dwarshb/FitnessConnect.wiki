@@ -14,6 +14,27 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 - **Risk Management**: Ajay Kundu and Prateek
 - **Content Writer**: Prateek and Ajay Kundu
 
+## Project Management and Communications:
+
+- Project Management Tools: We have Utilized project management tools such as GitHub to manage tasks, track progress, and monitor project milestones. Created user stories, tasks, and epics to break down work into manageable units, assigning them to team members and tracking their completion.
+
+- Regular Agile Practices: Adopted Agile methodologies with regular sprint planning, stand-up meetings, and retrospectives.
+Tracked progress using burndown charts, velocity metrics, and sprint reviews to assess the team's performance and adjust strategies as needed.
+
+- Communication Channels: Maintained open and transparent communication channels within the team and with stakeholders.
+Utilized collaboration tools such as Microsoft Teams, fostering a collaborative and responsive environment.
+
+- Task Management: Employed task management tools to assign, track, and prioritize individual tasks, ensuring a clear understanding of responsibilities and progress.
+
+- Milestones and Schedule: Defined project milestones and adhered to a well-planned schedule, regularly reviewing and adjusting timelines to accommodate changes and meet project goals.
+
+- GitHub for Issue Communication: Utilized GitHub's issue tracking system for transparent communication of problems, assigning issues to team members, and facilitating collaboration on resolutions.
+
+- Assigned Labels and Milestones: Assigned labels to categorize and prioritize issues, while leveraging milestones for tracking progress and ensuring timely resolution within the GitHub issue tracking system.
+
+
+
+
 ## Team Communications Plan
 
 ## Working Team Meetings
