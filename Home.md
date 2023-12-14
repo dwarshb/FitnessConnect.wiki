@@ -6,13 +6,13 @@ In an increasingly health-conscious world, staying fit and motivated is a challe
 ## Team Roles
 
 - **Project Manager**: Darshan Bhanushali
-- **Development Lead**: Tirath Patel
+- **Development Lead**: Tirth Patel
 - **Test Lead**: Ajay Kundu 
-- **Developers**: Darshan Bhanushali, Pratik Kadam, Ajay Kundu, Tirath Patel
-- **Requirements Engineer**: Ajay Kundu, Tirath Patel
-- **Architecture**: Ajay Kundu
-- **Risk Management**: Ajay Kundu and Prateek
-- **Content Writer**: Prateek and Ajay Kundu
+- **Developers**: Darshan Bhanushali, Pratik Kadam, Ajay Kundu, Tirth Patel
+- **Requirements Engineer**: Ajay Kundu, Tirth Patel
+- **Architecture**: Pratik Kadam
+- **Risk Management**: Ajay Kundu and Pratik Kadam
+- **Content Writer**: Pratik Kadam and Ajay Kundu
 
 ## Project Management and Communications:
 
